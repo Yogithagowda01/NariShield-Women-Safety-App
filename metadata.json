@@ -1,0 +1,5 @@
+{
+  "name": "NariShield",
+  "description": "A modern women's safety application prototype featuring SOS alerts, trusted contacts, safe places, and AI safety assistance.",
+  "requestFramePermissions": ["microphone", "geolocation", "camera"]
+}
